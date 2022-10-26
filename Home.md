@@ -8,3 +8,6 @@ Als eerste testte ik of ik met tab door de website kon navigeren. Dit werkte pri
 <br>
 <br>
 ![h1h2 koala](https://user-images.githubusercontent.com/112855849/197977263-f3f3c98f-ad72-4155-bba7-b07b318d49b9.png)
+<br>
+<br>
+screenreader
