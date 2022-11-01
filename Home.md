@@ -11,3 +11,6 @@ Als eerste testte ik of ik met tab door de website kon navigeren. Dit werkte pri
 <br>
 <br>
 screenreader
+
+Ook heb ik het kleurcontrast getest. Deze kwam goed uit de test:
+![screenshot colorcontrast](https://user-images.githubusercontent.com/112855849/199210802-da9f52f8-7fb9-43d1-b76f-ab190fa31167.png)
