@@ -13,7 +13,7 @@ Als eerste testte ik of ik met tab door de website kon navigeren. Dit werkte pri
 De screenreadertest ging precies zoals ik dacht. Door de logische volgorde in kopniveaus kan je op een goede manier door de site navigeren.
 <br>
 
-Ook heb ik het kleurcontrast getest. Deze kwam goed uit de test:
+Ook heb ik naar het kleurcontrast gekeken. Deze kwam goed uit de test:
 <br>
 <br>
 ![screenshot colorcontrast](https://user-images.githubusercontent.com/112855849/199210802-da9f52f8-7fb9-43d1-b76f-ab190fa31167.png)
