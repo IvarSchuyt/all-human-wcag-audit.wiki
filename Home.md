@@ -10,7 +10,10 @@ Als eerste testte ik of ik met tab door de website kon navigeren. Dit werkte pri
 ![h1h2 koala](https://user-images.githubusercontent.com/112855849/197977263-f3f3c98f-ad72-4155-bba7-b07b318d49b9.png)
 <br>
 <br>
-screenreader
+De screenreadertest ging precies zoals ik dacht. Door de logische volgorde in kopniveaus kan je op een goede manier door de site navigeren.
+<br>
 
 Ook heb ik het kleurcontrast getest. Deze kwam goed uit de test:
+<br>
+<br>
 ![screenshot colorcontrast](https://user-images.githubusercontent.com/112855849/199210802-da9f52f8-7fb9-43d1-b76f-ab190fa31167.png)
